@@ -3,7 +3,8 @@
 <br />
 <br />
 Founding engineer at&nbsp; <a href="https://www.agno.com/"><img src="https://github.com/agno-agi.png" width="14" height="14" /> Agno</a>, working on AgentOS and the SDK.<br />
-Currently Building Agents Runtime and learning deep learning from first principles and writing about it.
+I'm open to collaborating on agents, machine learning and deep learning.<br />
+Hit me up: <a href="mailto:ayush5april@gmail.com">ayush5april@gmail.com</a>
 
 <br />
 <br />
