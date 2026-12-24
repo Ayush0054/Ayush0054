@@ -10,7 +10,7 @@ Hit me up: <a href="mailto:ayush5april@gmail.com">ayush5april@gmail.com</a>
 <br />
 <br />
 
-<a href="https://yusveng.com">[Website]</a><span>&ensp;</span><a href="https://yusveng.com/blog">[Blog]</a><span>&ensp;</span><a href="https://github.com/Ayush0054">[GitHub]</a><span>&ensp;</span><a href="https://x.com/yusveng">[X]</a>
+<a href="https://yusveng.com">[Website]</a><span>&ensp;</span><a href="https://yusveng.com/blog">[Writings]</a><span>&ensp;</span><a href="https://github.com/Ayush0054">[GitHub]</a><span>&ensp;</span><a href="https://x.com/yusveng">[X]</a>
 </div>
 <br />
 <br />
